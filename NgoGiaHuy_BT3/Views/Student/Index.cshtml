@@ -1,0 +1,30 @@
+﻿@model NgoGiaHuy_BT3.Models.StudentViewModel
+
+<div class="container mt-4">
+    <h2>Đăng ký chuyên ngành</h2>
+    <form asp-action="Index" method="post" class="col-md-6">
+        <div class="mb-3">
+            <label>MSSV:</label>
+            <input asp-for="MSSV" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label>Họ tên:</label>
+            <input asp-for="HoTen" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label>Điểm TB:</label>
+            <input asp-for="DiemTB" type="number" step="0.1" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label>Chuyên ngành:</label>
+            <select asp-for="ChuyenNganh" class="form-select">
+                <option value="CNPM">Công nghệ phần mềm</option>
+                <option value="HTTT">Hệ thống thông tin</option>
+                <option value="ANM">An ninh mạng</option>
+                <option value="TTNT">Trí tuệ nhân tạo</option>
+                <option value="MMT">Mạng máy tính</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-primary">Đăng ký</button>
+    </form>
+</div>

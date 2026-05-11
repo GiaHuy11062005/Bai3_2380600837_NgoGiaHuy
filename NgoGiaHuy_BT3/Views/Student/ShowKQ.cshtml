@@ -1,0 +1,14 @@
+﻿@model NgoGiaHuy_BT3.Models.StudentViewModel
+
+<div class="container mt-4">
+    <div class="alert alert-success">
+        <h4>Đăng ký thành công!</h4>
+        <p>Cảm ơn bạn <b>@Model.MSSV - @Model.HoTen</b> đã đăng ký chuyên ngành <b>@Model.ChuyenNganh</b></p>
+    </div>
+
+    <div class="alert alert-info">
+        <p>Số lượng sv đã đăng ký ngành giống bạn là: <b>@ViewBag.SoLuongCungNganh</b></p>
+    </div>
+    
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</div>
